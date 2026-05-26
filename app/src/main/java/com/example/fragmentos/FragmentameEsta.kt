@@ -62,7 +62,7 @@ class FragmentameEsta : Fragment() {
 
     override fun onDestroyView() {
         super.onDestroyView()
-        Log.i(tag, "onDestroyView")
+        Log.i(tag, "onDestroyViewXD")
         _binding = null
     }
 
